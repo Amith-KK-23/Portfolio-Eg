@@ -1,0 +1,44 @@
+body{
+    place-items: center;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+}
+
+img{
+
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border-style: solid;
+}
+
+.profilesection{
+    border-radius: 6%;
+    padding: 25pt;
+    width: 500px;
+    background-color: bisque;
+    text-align: center;
+    border-style: solid;
+}
+
+button{
+    background-color: #8B5A2B;
+    color: #FFF8E7;
+    padding: 8px 18px;
+    border: 2px solid #6F4E37;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+button:hover{
+    background-color: #6F4E37;
+    transform: scale(1.05);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
